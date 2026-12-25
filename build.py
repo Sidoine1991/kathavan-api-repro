@@ -49,7 +49,7 @@ def collect_files():
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
         for name in filenames:
             found.add(os.path.relpath(os.path.join(dirpath, name), ROOT))
-    return found
+    return sorted(found)
 
 
 def stage(files):

@@ -5,6 +5,10 @@ Kathavan Audio Pvt Ltd is a fictional company created for a Torodo internship ta
 
 Standard library only. Python 3.9 or newer.
 
+## Task 2: Reproducible Release Build
+
+Investigation, build commands, results and explanation: [TASK-2-RESULT.md](TASK-2-RESULT.md).
+
 ## Run locally
 
 ```
